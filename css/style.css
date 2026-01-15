@@ -1,0 +1,177 @@
+body {
+    background: #0b1220;
+    color: white;
+  }
+  
+  /* Navbar */
+  .navbar {
+    position: sticky;
+    top: 0;
+    background: rgba(0,0,0,0.8);
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 40px;
+    z-index: 100;
+  }
+  
+  .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+  }
+  
+  .nav-links a {
+    text-decoration: none;
+    color: white;
+  }
+  
+  /* Hero */
+  .hero {
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+  }
+  
+  /* Parallax Layers */
+  .layer-back {
+    background: linear-gradient(#0b1220, #1b2b40);
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    transform: translateZ(-1px) scale(2);
+  }
+  
+  .layer-front {
+    background: url('../assets/images/water.png') center/cover;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    opacity: 0.4;
+  }
+  
+  /* Hero Content */
+  .hero-content {
+    position: relative;
+    z-index: 5;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .hero h1 {
+    font-size: 4rem;
+  }
+  
+  /* Sections */
+  section {
+    padding: 100px 10%;
+  }
+  
+  footer {
+    padding: 40px;
+    text-align: center;
+    background: black;
+  }
+  .rotate {
+    color: #4fd1ff;
+    display: inline-block;
+  }
+  .card-grid {
+    display: flex;
+    gap: 40px;
+    margin-top: 50px;
+  }
+  
+  .flip-card {
+    width: 200px;
+    height: 200px;
+    perspective: 1000px;
+  }
+  
+  .flip-inner {
+    width: 100%;
+    height: 100%;
+    transition: 0.8s;
+    transform-style: preserve-3d;
+  }
+  
+  .flip-card:hover .flip-inner {
+    transform: rotateY(180deg);
+  }
+  
+  .flip-front, .flip-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: #1b2b40;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    backface-visibility: hidden;
+  }
+  
+  .flip-back {
+    transform: rotateY(180deg);
+    background: #4fd1ff;
+    color: black;
+  }
+  .horizontal {
+    display: flex;
+    width: 400vw;
+  }
+  
+  .panel {
+    width: 100vw;
+    height: 100vh;
+    font-size: 4rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  @media (max-width: 768px) {
+
+    .navbar {
+      flex-direction: column;
+      align-items: center;
+    }
+  
+    .nav-links {
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 10px;
+    }
+  
+    .hero h1 {
+      font-size: 2.5rem;
+      text-align: center;
+    }
+  
+    .card-grid {
+      flex-direction: column;
+      align-items: center;
+    }
+  
+    .horizontal {
+      flex-direction: row;
+    }
+  
+    .panel {
+      font-size: 2rem;
+    }
+  
+    section {
+      padding: 60px 5%;
+    }
+  }
+  .layer-back,
+  .layer-front,
+  .horizontal {
+    will-change: transform;
+  }
+  body {
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+            
